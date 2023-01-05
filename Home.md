@@ -1,1 +1,1 @@
-#1. [Python](https://pages.github.com/)
+#[Python](https://github.com/CS2613-WI2023/journal-connorwilson9/wiki/Python)
